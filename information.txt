@@ -1,0 +1,383 @@
+دسته بندی های کلی :
+آرایشی
+https://www.khanoumi.com/categories/makeup
+
+مراقبت پوست
+https://www.khanoumi.com/categories/skincare
+
+مراقبت و زیبایی مو
+https://www.khanoumi.com/categories/hair
+
+بهداشت شخصی و حمام
+https://www.khanoumi.com/categories/personal-care-detergents
+
+مکمل غذایی و ورزشی
+https://www.khanoumi.com/categories/nutritional-sports-supplement
+
+عطر و اسپری
+https://www.khanoumi.com/categories/scented-products
+
+لوازم برقی شخصی
+https://www.khanoumi.com/categories/electrical-personal-care
+
+مد و پوشاک
+https://www.khanoumi.com/categories/apparel
+
+کالای دیجیتال
+https://www.khanoumi.com/categories/electronic-devices
+
+طلا و نقره
+https://www.khanoumi.com/categories/gold-silver
+
+مادر و کودک
+https://www.khanoumi.com/categories/kids-care
+
+------------------------------------------------------------------------------------
+
+نمونه داده های هر محصول :
+
+{
+  "isSuccess": true,
+  "data": {
+    "id": "102699",
+    "slug": "lopina-color-sunscreen-cream-fluid-40-ml-102699",
+    "nameFa": "فلوئید ضد آفتاب SPF50 حجم 50 میلی لیتر",
+    "nameEn": "Lopina Color Sunscreen Cream SPF50 Fluid 50 ml",
+    "isPublished": true,
+    "isDiscontinued": false,
+    "isSalable": true,
+    "basePrice": 895000,
+    "salesPrice": 429900,
+    "discountPrice": 465100,
+    "discountPercent": 52,
+    "rate": 0,
+    "ratesCount": 0,
+    "commentsCount": 0,
+    "addedToWishListCount": 0,
+    "mainImageUrl": "https://storage.khanoumi.com/ProductImages/DSC00052-2025101822932662.jpg",
+    "pageTitle": null,
+    "pageH1": "فلوئید ضد آفتاب SPF50 لوپینا کالر حجم 50 میلی لیتر",
+    "flags": "",
+    "brand": {
+      "id": 4789,
+      "nameFa": "لوپینا کالر",
+      "nameEn": "Lopina Color",
+      "slug": "lopina-color",
+      "consideration": null
+    },
+    "breadcrumb": [
+      {
+        "level": 1,
+        "id": "27",
+        "slug": "skincare",
+        "nameFa": "مراقبت پوست"
+      },
+      {
+        "level": 2,
+        "id": "143",
+        "slug": "face-care",
+        "nameFa": "مراقبت صورت"
+      },
+      {
+        "level": 3,
+        "id": "149",
+        "slug": "sun-block-sun-protecter",
+        "nameFa": "ضد آفتاب"
+      }
+    ],
+    "weight": {
+      "value": 40,
+      "unit": "ml",
+      "packageWeight": 100
+    },
+    "images": [
+      {
+        "id": "107608",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/DSC00054-2025101822656642.jpg"
+      },
+      {
+        "id": "107609",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/DSC00053-202510182275815.jpg"
+      },
+      {
+        "id": "107610",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/DSC00051-202510182277407.jpg"
+      }
+    ],
+    "videos": [],
+    "variants": [
+      {
+        "id": "600022448",
+        "itemProposalId": "3202a20a73a046f0af45d5aad5c19f79_a783891b63da4530be1f3e13b9cd8ee7",
+        "color": null,
+        "weight": {
+          "value": 40,
+          "unit": "ml",
+          "packageWeight": 100
+        },
+        "isSalable": true,
+        "basePrice": 895000,
+        "salesPrice": 429900,
+        "discountPrice": 465100,
+        "discountPercent": 52,
+        "limit": 3,
+        "leadTime": 2,
+        "giftVariantNameFa": null,
+        "flags": "None",
+        "vendorDisplayName": null,
+        "shipBySeller": false,
+        "goldBasePrice": null
+      }
+    ],
+    "descriptionMarkdown": null,
+    "howToUseMarkdown": null,
+    "descriptionMeta": "خرید اینترنتی فلوئید ضد آفتاب SPF50 لوپینا کالر حجم 50 میلی لیتر دارای بافت سبک با قیمت مناسب و تخفیف ویژه از فروشگاه اینترنتی آرایشی و بهداشتی خانومی",
+    "descriptionHtmlEn": null,
+    "descriptionHtmlFa": "<p style=\"text-align: right;\"><strong>نوع</strong>:&nbsp;فلوئید</p>\r\n<p style=\"text-align: right;\"><strong>مناسب</strong> <strong>نوع</strong> <strong>پوست</strong>:&nbsp;انواع پوست</p>\r\n<p style=\"text-align: right;\"><strong>محافظت در برابر UVA</strong>:&nbsp;دارد</p>\r\n<p style=\"text-align: right;\"><strong>محافظت در برابر UVB</strong>:&nbsp;دارد</p>\r\n<p style=\"text-align: right;\"><strong>بافت</strong>:سبک</p>\r\n<p style=\"text-align: right;\"><strong>حجم</strong>: 50 میلی لیتر</p>\r\n<p style=\"text-align: right;\"><strong>سن</strong>:همه سنین</p>\r\n<p style=\"text-align: right;\"><strong>مناسب برای</strong>:خانم ها و آقایان</p>\r\n<p style=\"text-align: right;\"><strong>نواحی قابل استفاده</strong>:&nbsp;صورت</p>\r\n<p style=\"text-align: right;\"><strong>برند</strong>:&nbsp;لوپینا کالر</p>\r\n<p style=\"text-align: right;\"><strong>مبدا</strong> <strong>برند</strong>:&nbsp;ایران</p>\r\n<p style=\"text-align: right;\"><strong>کشور</strong> <strong>سازنده</strong>:&nbsp;ایران</p>",
+    "howToUseHtml": "<p style=\"text-align: right;\"><strong>هشدار مصرف:</strong><br />درصورت بروز حساسیت از استفاده مجدد این محصول خودداری کنید.</p>\r\n<p style=\"text-align: right;\"><strong>نحوه استفاده:</strong><br />ضد آفتاب را 15 دقیقه قبل از قرار گرفتن دربرابر نور خورشید استفاده کنید. بهتر است هر 2 ساعت یکبار آن را تمدید کنید.</p>"
+  }
+}
+
+
+
+یا مورد دیگر :
+
+{
+  "isSuccess": true,
+  "data": {
+    "id": "25475",
+    "slug": "syn-skin-syn-beauty-bb-cream-spf30-25475",
+    "nameFa": "کرم بیوتی بالم بی بی (ب ب کرم)",
+    "nameEn": "Syn Skin Syn Beauty BB Cream SPF30",
+    "isPublished": true,
+    "isDiscontinued": false,
+    "isSalable": true,
+    "basePrice": 580000,
+    "salesPrice": 437000,
+    "discountPrice": 143000,
+    "discountPercent": 25,
+    "rate": 3.696629,
+    "ratesCount": 267,
+    "commentsCount": 317,
+    "addedToWishListCount": 1244,
+    "mainImageUrl": "https://storage.khanoumi.com/ProductImages/25475-202462211162313.jpg",
+    "pageTitle": "بی بی کرم ساین اسکین مدل Syn Beauty حجم 40 میلی لیتر",
+    "pageH1": "بی بی کرم ساین اسکین مدل Syn Beauty حجم 40 میلی لیتر",
+    "flags": "",
+    "brand": {
+      "id": 2579,
+      "nameFa": "ساین اسکین",
+      "nameEn": "Syn Skin",
+      "slug": "syn-skin",
+      "consideration": "این کالا به صورت بی‌واسطه از کارخانه تولیدی در ایران تامین شده و اصالت آن توسط خانومی تایید می‌شود."
+    },
+    "breadcrumb": [
+      {
+        "level": 1,
+        "id": "8",
+        "slug": "makeup",
+        "nameFa": "آرایشی"
+      },
+      {
+        "level": 2,
+        "id": "9",
+        "slug": "face-makeup",
+        "nameFa": "آرایش صورت"
+      },
+      {
+        "level": 3,
+        "id": "238",
+        "slug": "bb-cream-cc-cream",
+        "nameFa": "کرم BB و کرم CC"
+      }
+    ],
+    "weight": {
+      "value": 40,
+      "unit": "g",
+      "packageWeight": 70
+    },
+    "images": [
+      {
+        "id": "59126",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/25475-(2)-20246221116951.jpg"
+      },
+      {
+        "id": "59127",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/25475-(3)-2024622111610926.jpg"
+      },
+      {
+        "id": "59128",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/25475-(4)-2024622111612473.jpg"
+      },
+      {
+        "id": "59129",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/25475-(5)-2024622111613285.jpg"
+      },
+      {
+        "id": "59130",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/DSC06075-202461615170315-2024622111619734.jpg"
+      },
+      {
+        "id": "82378",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/25475-202536133043157.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "id": "120ef83f-277f-4e1b-8a52-6b43fd360b84",
+        "videoUrl": "https://vod.khanoumi.com/products/syn-skin-syn-beauty-bb-cream-spf30-review-video-25475.mp4",
+        "coverImageUrl": "https://cdn.khanoumi.com/metro/covers/syn-skin-syn-beauty-bb-cream-spf30-review-video-cover-25475.jpg",
+        "thumbnailImageUrl": "https://cdn.khanoumi.com/metro/thumbnails/syn-skin-syn-beauty-bb-cream-spf30-review-video-cover-25475.jpg"
+      }
+    ],
+    "variants": [
+      {
+        "id": "523800052",
+        "itemProposalId": "LOT388073_510174fadb5e4cf39d02382a3968aebb",
+        "color": null,
+        "weight": {
+          "value": 40,
+          "unit": "g",
+          "packageWeight": 70
+        },
+        "isSalable": true,
+        "basePrice": 580000,
+        "salesPrice": 437000,
+        "discountPrice": 143000,
+        "discountPercent": 25,
+        "limit": 3,
+        "leadTime": 0,
+        "giftVariantNameFa": null,
+        "flags": "None",
+        "vendorDisplayName": null,
+        "shipBySeller": false,
+        "goldBasePrice": null
+      }
+    ],
+    "descriptionMarkdown": null,
+    "howToUseMarkdown": null,
+    "descriptionMeta": "خرید بی بی کرم ساین اسکین مدل Syn Beauty حاوی کلاژن، لاکتیل، مناسب استفاده روزانه، مهمانی دارای بافت سبک، مرطوب کننده قوی و ضد التهاب و ضد چروک ",
+    "descriptionHtmlEn": null,
+    "descriptionHtmlFa": "<p style=\"text-align: right;\">بی بی کرم یکی از محصولات جدید و چندکاره در دنیای زیبایی است که به عنوان ترکیبی از مرطوب&zwnj;کننده، ضدآفتاب و کرم پودر شناخته می&zwnj;شود. برخلاف&nbsp;<a href=\"https://www.khanoumi.com/categories/makeup/face-makeup/foundation-makeup\" target=\"_blank\">کرم پودر</a> که بیشتر برای پوشاندن عیوب پوست استفاده می&zwnj;شود،&nbsp;بی بی کرم محصولی سبک&zwnj;تر است که علاوه بر ایجاد پوشش مناسب، به تغذیه و مراقبت از پوست نیز کمک می&zwnj;کند.&nbsp;<a href=\"https://www.khanoumi.com/categories/makeup/face-makeup/bb-cream-cc-cream\" target=\"_blank\">بی بی کرم</a>&nbsp;به خصوص برای استفاده روزانه و افرادی که به دنبال ظاهری طبیعی&zwnj;تر هستند، ایده&zwnj;آل است.</p>\r\n<p style=\"text-align: right;\">بی بی کرم ساین اسکین یکی از بهترین گزینه&zwnj;ها در این دسته&zwnj;بندی است که برای انواع پوست طراحی شده است. این محصول دارای ترکیباتی است که رطوبت پوست را حفظ کرده و از خشکی آن جلوگیری می&zwnj;کند. همچنین، به دلیل داشتن SPF، پوست را در برابر اشعه&zwnj;های مضر آفتاب محافظت می&zwnj;کند. BB کرم ساین اسکین با بافتی سبک و قابلیت جذب سریع، پوستی یکنواخت و شفاف به شما می&zwnj;بخشد.</p>\r\n<p style=\"text-align: right;\">اگر به دنبال محصولی هستید که همزمان پوستتان را تغذیه، محافظت و زیبا کند، بی بی کرم ساین اسکین انتخابی ایده&zwnj;آل است. این کرم به شما کمک می&zwnj;کند تا با کمترین تلاش، پوستی شاداب و بی&zwnj;عیب داشته باشید.</p>\r\n<p style=\"text-align: right;\">&nbsp;&nbsp;</p>\r\n<h2 style=\"text-align: right;\">مشخصات اصلی بی بی کرم ساین اسکین</h2>\r\n<p style=\"text-align: right;\"><strong>بافت:</strong> کرم</p>\r\n<p style=\"text-align: right;\"><strong>SPF:</strong> دارد</p>\r\n<p style=\"text-align: right;\"><strong>جلوه نهایی:</strong> مات</p>\r\n<p style=\"text-align: right;\"><strong>مناسب نوع پوست:</strong> انواع پوست</p>\r\n<p style=\"text-align: right;\"><strong>پوشانندگی:</strong> بالا</p>\r\n<p style=\"text-align: right;\"><strong>استفاده:</strong> راحت و سریع</p>\r\n<p style=\"text-align: right;\"><strong>ترکیبات موثر:</strong> کلاژن، لاکتیل، آلوئه ورا، روغن بابونه</p>\r\n<p style=\"text-align: right;\"><strong>کاربرد:</strong> استفاده روزانه، مهمانی، گریم تخصصی</p>\r\n<p style=\"text-align: right;\"><strong>پایه رنگ محصول:</strong> کرم، بژ</p>\r\n<p style=\"text-align: right;\"><strong>رنگبندی:</strong> ندارد - تک رنگ</p>\r\n<p style=\"text-align: right;\"><strong>ماندگاری:</strong> زیاد</p>\r\n<p style=\"text-align: right;\"><strong>حجم:</strong> 40 میلی لیتر</p>\r\n<p style=\"text-align: right;\"><strong>نوع محفظه نگهدارنده:</strong> تیوپی</p>\r\n<p style=\"text-align: right;\"><strong>برند:</strong> ساین اسکین (Syn Skin)</p>\r\n<p style=\"text-align: right;\"><strong>کشور سازنده:</strong> ایران</p>\r\n<p style=\"text-align: right;\"><strong>سایر ویژگی&zwnj;ها:</strong> بافت سبک، مرطوب کننده قوی، نرم کننده پوست، ضد التهاب، ضد چروک، آبرسان، محافظ پوست در برابر اشعه&zwnj;های UVB و UVA</p>\r\n<p style=\"text-align: right;\"><strong>ترکیبات:</strong> آب دیونیزه، دایمتیکون، آرشیدیل بهنات، لورت-7، تری دسیل ایزونونانوات، زینک اکساید، پی ای جی -10 دایمتیکون، سولفات باریم، لانوریل لیسین و متیل متاکریلات کراس پلیمر، سیلی بوم ماریانوم، کارنوزین، توکوفرول، تیتانیم دی اکسید، آلومینا، استئاریک اسید و هگزیل-3 گلیسریل اسکوربات، بوتیلن گلیکول، اتیل هگزیل متوکسی سینامات، روغن بابونه، آلفا بیزابول، سدیم لاکتات، اینوزیتول، سدیم، پی سی ای، عصاره آلوئه ورا، بوتیل&zwnj;متوکسی&zwnj;دی&zwnj;بنزوئیل&zwnj;متان، پلی&zwnj;متیل متاکریلات، اسانس، متیل ایزوتیازولینون، بنزایزوتیازولینون1%.</p>\r\n<p style=\"text-align: right;\">&nbsp;</p>\r\n<h2 style=\"text-align: right;\">مزایای ب ب کرم سایت اسکین</h2>\r\n<p style=\"text-align: right;\">بی بی کرم synskin یکی از محصولات مراقبتی و آرایشی برتر است که به دلیل مزایای چندکاره&zwnj;اش، طرفداران زیادی دارد. این کرم با ترکیبات خاص خود، علاوه بر ایجاد پوشش طبیعی روی پوست، به مراقبت و تغذیه آن نیز کمک می&zwnj;کند. یکی از ویژگی&zwnj;های برجسته این محصول، داشتن SPF است که از پوست در برابر اشعه&zwnj;های مضر آفتاب محافظت می&zwnj;کند. همچنین، به دلیل فرمولاسیون سبک، به راحتی روی پوست پخش شده و حس سنگینی ایجاد نمی&zwnj;کند.</p>\r\n<p style=\"text-align: right;\">بی بی کرم ساین اسکین رنگ روشن برای افرادی با پوست&zwnj;های روشن طراحی شده است و علاوه بر ایجاد ظاهری یکنواخت، باعث کاهش لکه&zwnj;های تیره و قرمزی پوست می&zwnj;شود. این محصول رطوبت پوست را حفظ کرده و از خشکی آن جلوگیری می&zwnj;کند، به همین دلیل برای استفاده روزانه مناسب است.</p>\r\n<p style=\"text-align: right;\">اگر به دنبال محصولی هستید که همزمان پوست شما را مرطوب، محافظت و زیبا کند، ب ب کرم ساین اسکین بهترین انتخاب برای داشتن ظاهری طبیعی و شاداب است.</p>\r\n<p style=\"text-align: right;\">&nbsp;</p>\r\n<h2 style=\"text-align: right;\">خرید بی بی کرم ساین اسکین با بهترین قیمت از خانومی</h2>\r\n<p style=\"text-align: right;\">اگر به دنبال خرید بی بی کرم باکیفیت و اصل هستید، بی بی کرم synbeauty از برند&nbsp;<a href=\"https://www.khanoumi.com/brands/syn-skin\" target=\"_blank\">ساین اسکین</a> یکی از بهترین انتخاب&zwnj;هاست. این محصول با فرمولاسیون خاص خود علاوه بر پوشش&zwnj;دهی مناسب، از پوست شما در برابر اشعه&zwnj;های مضر آفتاب محافظت کرده و به رطوبت&zwnj;رسانی آن کمک می&zwnj;کند.</p>\r\n<p style=\"text-align: right;\">در فروشگاه اینترنتی خانومی، شما می&zwnj;توانید این محصول و سایر لوازم آرایشی&nbsp; را با اطمینان از کیفیت و اصالت کالا خریداری کنید. سایت خانومی با ارائه تنوع بالای محصولات و تخفیف&zwnj;های ویژه، تجربه&zwnj;ای لذت&zwnj;بخش از <a href=\"https://www.khanoumi.com/\" target=\"_blank\">خرید&nbsp;لوازم آرایشی اصل</a>&nbsp;را برای شما فراهم می&zwnj;کند. قیمت بی بی کرم ساین اسکین در این فروشگاه بسیار مناسب بوده و با ضمانت اصالت کالا و ارسال سریع به دست شما می&zwnj;رسد.</p>\r\n<p style=\"text-align: right;\">با انتخاب خانومی، نه تنها از کیفیت بالای محصولات لذت می&zwnj;برید، بلکه خریدی امن و مقرون&zwnj;به&zwnj;صرفه را تجربه خواهید کرد.</p>",
+    "howToUseHtml": "<p>مقدار مناسبی از بی &zwnj;بی&zwnj;کرم ساین اسکین را روی پوست تمیز صورت و گردن ماساژ دهید.</p>\r\n<p>با وجود ترکیبات ضد آفتاب در این محصول، پیشنهاد می&zwnj;شود هر 4 ساعت یکبار کرم را تجدید کنید.</p>\r\n<p>&nbsp;</p>\r\n<h3>هشدار مصرف:</h3>\r\n<p>از برخورد کرم با زخم باز و درون چشم خودداری کنید.</p>"
+  }
+}
+
+
+
+{
+  "isSuccess": true,
+  "data": {
+    "id": "34884",
+    "slug": "top-shop-argan-oil-revitalizing-hair-mask-500ml-34884",
+    "nameFa": "ماسک مو با آب کشی حاوی روغن آرگان حجم 500 میلی لیتر",
+    "nameEn": "Top Shop Argan Oil Revitalizing Hair Mask 500ml",
+    "isPublished": true,
+    "isDiscontinued": false,
+    "isSalable": true,
+    "basePrice": 611000,
+    "salesPrice": 418500,
+    "discountPrice": 192500,
+    "discountPercent": 32,
+    "rate": 3.570175,
+    "ratesCount": 228,
+    "commentsCount": 304,
+    "addedToWishListCount": 1275,
+    "mainImageUrl": "https://storage.khanoumi.com/ProductImages/DSC00012-202469163231910.jpg",
+    "pageTitle": null,
+    "pageH1": "ماسک مو داخل حمام آرگان تاپ شاپ فاقد پارابن و سولفات حجم 500 میلی لیتر",
+    "flags": "",
+    "brand": {
+      "id": 2971,
+      "nameFa": "تاپ شاپ",
+      "nameEn": "Top Shop",
+      "slug": "top-shop",
+      "consideration": null
+    },
+    "breadcrumb": [
+      {
+        "level": 1,
+        "id": "58",
+        "slug": "hair",
+        "nameFa": "مراقبت و زیبایی مو"
+      },
+      {
+        "level": 2,
+        "id": "625",
+        "slug": "hair-care",
+        "nameFa": "مراقبت از مو"
+      },
+      {
+        "level": 3,
+        "id": "67",
+        "slug": "hair-mask",
+        "nameFa": "ماسک مو"
+      }
+    ],
+    "weight": {
+      "value": 500,
+      "unit": "ml",
+      "packageWeight": 590
+    },
+    "images": [
+      {
+        "id": "57720",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/DSC00016-202469163752699.jpg"
+      },
+      {
+        "id": "57721",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/DSC00011-20246916381574.jpg"
+      },
+      {
+        "id": "57753",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/34884-2024610101311770.jpg"
+      },
+      {
+        "id": "58530",
+        "imageUrl": "https://storage.khanoumi.com/ProductImages/34884-2024615174329723.jpg"
+      }
+    ],
+    "videos": [],
+    "variants": [
+      {
+        "id": "506700439",
+        "itemProposalId": "LOT395609_9160a90ed5214477bbe0c5940b73a824",
+        "color": null,
+        "weight": {
+          "value": 500,
+          "unit": "ml",
+          "packageWeight": 590
+        },
+        "isSalable": true,
+        "basePrice": 611000,
+        "salesPrice": 418500,
+        "discountPrice": 192500,
+        "discountPercent": 32,
+        "limit": 3,
+        "leadTime": 0,
+        "giftVariantNameFa": null,
+        "flags": "None",
+        "vendorDisplayName": null,
+        "shipBySeller": false,
+        "goldBasePrice": null
+      }
+    ],
+    "descriptionMarkdown": null,
+    "howToUseMarkdown": null,
+    "descriptionMeta": "خرید آنلاین ماسک مو داخل حمام آرگان تاپ شاپ فاقد پارابن و سولفات حجم 500 میلی لیتر و انواع محصولات آرایشی و بهداشتی با بهترین قیمت و کیفیت در فروشگاه خانومی",
+    "descriptionHtmlEn": null,
+    "descriptionHtmlFa": "<p>ماسک مو داخل حمام آرگان تاپ شاپ فاقد پارابن و سولفات است که در حجم 500 میلی لیتر تهیه شده و نیاز به آبکشی دارد. این محصول، حاوی روغن آرگان است و با دارا بودن ترکیبات مفید و موثر موها را آبرسانی کرده و موجب تقویت و تغذیه آن&zwnj;ها می&zwnj;شود. همچنین ماسک مو داخل حمام آرگان تاپ شاپ در ترمیم و بازسازی موها تاثیرگذار بوده و به خاطر داشتن آنتی اکسیدان از موها به خوبی در برابر رادیکال&zwnj;های آزاد و عوامل مخرب دیگر محافظت می&zwnj;کند.</p>\r\n<p>&nbsp;</p>\r\n<h2>مشخصات اصلی محصول:</h2>\r\n<p><strong>نوع:</strong> ماسک</p>\r\n<p><strong>ماهیت:</strong> کرم</p>\r\n<p><strong>مناسب برای موهای:</strong> آسیب دیده</p>\r\n<p><strong>نوع پوست سر:</strong> انواع پوست</p>\r\n<p><strong>کارایی:</strong> آبرسان، نرم کننده، تقویت ساقه مو</p>\r\n<p><strong>نیاز به آبکشی:</strong> دارد</p>\r\n<p><strong>حجم:</strong> 500 میلی لیتر</p>\r\n<p><strong>ترکیبات موثر:</strong> روغن آرگان و ویتامین E، فاقد سولفات و پارابن</p>\r\n<p><strong>نوع محفظه نگهدارنده:</strong> کاسه&zwnj;ای</p>\r\n<p><strong>مناسب برای:</strong> بزرگسال</p>\r\n<p><strong>برند:</strong> تاپ شاپ</p>\r\n<p><strong>مبدا برند:</strong> ایران</p>\r\n<p><strong>کشور سازنده:</strong> ایران</p>\r\n<p><strong>سایر ویژگی&zwnj;ها:</strong> از بین برنده شکنندگی مو، تغذیه کننده، ترمیم کننده، انعطاف بخشیدن به مو، حفظ حالت ارتجاعی مو، محافظت از ساقه مو، درخشان کننده</p>\r\n<p><strong>مواد تشکیل دهنده:</strong> آب دیونیزه، گلیسیرین، ستیل الکل، ستریمونیوم کلراید، کوکامیدو پروپیل بتانین، روغن آرگان، پارافین مایع با گرید بهداشتی، سدیم پی سی اس، اسید سیتریک، اسانس مجاز آرایشی و بهداشتی، ویتامین E</p>\r\n<p>&nbsp;</p>\r\n<h3>نقد و بررسی محصول:</h3>\r\n<p>موهای ما ممکن است به خاطر عادت&zwnj;های اشتباه و استفاده از مواد شوینده نامناسب، دچار آسیب شده و نرمی و لطافت خود را از دست دهند. بنابراین برای حفظ سلامتی و بازگرداندن شادابی و شفافیت موها باید از محصولات مراقبتی که حاوی مواد مفید و مغذی برای موها هستند، استفاده کرد. روغن آرگان یکی از مواد بسیار مغذی و پر خاصیتی است که سرشار از امگا 9 یا امگا 6 بوده و برای پوست و مو فواید و تاثیرات مثبتی دارد. در ترکیبات ماسک مو تاپ شاپ از روغن آرگان استفاده شده است تا موها را آبرسانی و رطوبت رسانی کرده و با حفظ رطوبت، به رفع خشکی و وزی مو کمک کند. این محصول با دارا بودن روغن آرگان، گلیسیرین و ویتامین E موها را به خوبی تغذیه کرده و از ساقه مو محافظت می&zwnj;کند. همچنین ماسک مو تاپ شاپ، موجب افزایش نرمی و لطافت موها شده و به رفع الکتریسیته ساکن مو و جلوگیری از ایجاد موخورده کمک می کند. به طور کلی ماسک مو روغن آرگان تاپ شاپ با تقویت موها در حفظ حالت ارتجاعی آن و جلوگیری از شکنندگی مو تاثیرگذار بوده و موجب ترمیم و بازسازی آن می&zwnj;شود. این محصول به افزایش براقیت و درخشندگی موها کمک کرده و بعد از استفاده نیاز به آبکشی دارد.</p>",
+    "howToUseHtml": "<p>مقداری از ماسک مو را کف دست خود ریخته و به طور یکنواخت روی ساقه شسته شده ماساژ دهید.</p>\r\n<p>به مدت دو تا سه دقیقه به آرامی آن را روی ساقه موها ماساژ دهید، پس از پنج دقیقه کامل آبکشی کنید.</p>\r\n<p>&nbsp;</p>\r\n<h3>هشدار مصرف:</h3>\r\n<p>در صورت بروز حساسیت، از استفاده مجدد محصول خودداری کنید.</p>\r\n<p>دور از دسترس کودکان نگهداری شود.</p>"
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
